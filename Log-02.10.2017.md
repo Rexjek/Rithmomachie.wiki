@@ -1,6 +1,7 @@
 Willkommen auf dem Rithmomachie Entwicklungs "Blog"!
 
-Erster Eintrag, 02.10.2017
+Erster Eintrag, 02.10.2017  
+
  -Aufgabenverteilung und Besprechen des weiteren Vorgehens  
 
  -Vorbereitung der Organisation für das Projekt:  
